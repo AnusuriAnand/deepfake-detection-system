@@ -1,0 +1,21 @@
+# Python virtual environments
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Runtime uploads and Gradio flagged media
+uploads/
+.gradio/
+
+# Environment variables & OS files
+.env
+.DS_Store
+Thumbs.db

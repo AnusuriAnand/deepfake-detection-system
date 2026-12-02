@@ -1,0 +1,11 @@
+{
+  "n_mfcc": 13,
+  "feature_type": "mfcc_mean",
+  "labels": {
+    "0": "Real audio",
+    "1": "Fake audio"
+  },
+  "model_type": "RandomForestClassifier",
+  "sample_rate": null,
+  "accuracy_on_test": 0.9651118695487296
+}
